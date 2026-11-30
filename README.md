@@ -111,4 +111,4 @@ The notebook loads `rbi_daily_digital_payments.csv` from its own folder, so eith
 ## Author
 **Sherin Kunjumon**
 Junior Data Analyst | Power BI · Excel · MySQL · Python
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
+[LinkedIn](https://www.linkedin.com/in/sherin-kunjumon-334b31277/) · [GitHub](https://github.com/sherink7072-blip)
